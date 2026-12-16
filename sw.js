@@ -1,7 +1,7 @@
 /* Love, Light & Lotus — offline support.
    Serves the saved copy instantly (so it opens in studios with no Wi-Fi),
    then quietly fetches the latest version for next time. */
-const CACHE = "lll-v2";
+const CACHE = "lll-v3";
 const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png", "./favicon.png"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
